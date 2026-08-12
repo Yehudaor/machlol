@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#10131a" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="מכלול — חידון ידע כללי: תורה ויהדות, ארץ ומדינה, צבא, תרבות ומדע, וזיהוי דמויות מפתח"
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="מכלול" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>מכלול · חידון ידע כללי</title>
+
+    <!-- מסך הפתיחה מוטמע כאן ולא ב־React, כדי שייראה מיד לפני טעינת האפליקציה -->
+    <style>
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #fbf3e4;
+        color: #3e4b6b;
+        font-family: 'Heebo', 'Segoe UI', 'Noto Sans Hebrew', system-ui, sans-serif;
+        transition: opacity 0.45s ease;
+      }
+      #splash.hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #splash .mark {
+        width: 128px;
+        height: 128px;
+        border-radius: 28px;
+        display: block;
+      }
+      #splash .name {
+        font-size: 2.6rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        color: #b4741c;
+        margin-top: 18px;
+        line-height: 1;
+      }
+      #splash .tag {
+        font-size: 0.95rem;
+        color: #7d7261;
+        margin-top: 8px;
+      }
+      #splash .sig {
+        position: absolute;
+        bottom: calc(34px + env(safe-area-inset-bottom));
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 7px;
+      }
+      #splash .sig .rule {
+        width: 34px;
+        height: 1px;
+        background: #c9bca2;
+      }
+      #splash .sig .by {
+        font-size: 11px;
+        letter-spacing: 0.36em;
+        font-weight: 500;
+        color: #8a7c66;
+        direction: ltr;
+      }
+      @media (prefers-color-scheme: dark) {
+        #splash {
+          background: #10131a;
+        }
+        #splash .name {
+          color: #e0b45c;
+        }
+        #splash .tag {
+          color: #99a1ae;
+        }
+        #splash .sig .by {
+          color: #6d7482;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="splash">
+      <svg class="mark" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="512" height="512" rx="112" fill="#1B2436" />
+        <circle cx="256" cy="256" r="150" fill="none" stroke="#E0A33C" stroke-width="12" />
+        <ellipse
+          cx="256"
+          cy="256"
+          rx="66"
+          ry="150"
+          fill="none"
+          stroke="#E0A33C"
+          stroke-width="9"
+          opacity=".65"
+        />
+        <line x1="106" y1="256" x2="406" y2="256" stroke="#E0A33C" stroke-width="9" opacity=".65" />
+        <line
+          x1="140"
+          y1="172"
+          x2="372"
+          y2="172"
+          stroke="#FBF3E4"
+          stroke-width="8"
+          stroke-linecap="round"
+          opacity=".8"
+        />
+        <line
+          x1="140"
+          y1="340"
+          x2="372"
+          y2="340"
+          stroke="#FBF3E4"
+          stroke-width="8"
+          stroke-linecap="round"
+          opacity=".8"
+        />
+      </svg>
+      <div class="name">מַכְלוֹל</div>
+      <div class="tag">חידון ידע כללי</div>
+      <div class="sig">
+        <div class="rule"></div>
+        <div class="by">ALUSH&nbsp;STUDIO</div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

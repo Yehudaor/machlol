@@ -1,0 +1,658 @@
+{
+  "hillel": {
+    "file": "hillel.jpg",
+    "license": "Attribution",
+    "artist": "Tamar HaYardeni",
+    "credit": "Own work by the original uploader",
+    "source": "https://commons.wikimedia.org/wiki/File:Hillel22.jpg",
+    "via": "he"
+  },
+  "rabbi-akiva": {
+    "file": "rabbi-akiva.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "Mantua Haggadah",
+    "source": "https://commons.wikimedia.org/wiki/File:Akiva.png",
+    "via": "he"
+  },
+  "yehuda-hanasi": {
+    "file": "yehuda-hanasi.jpg",
+    "license": "Public domain",
+    "artist": "Amit A.",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Betshearimrabbifront.JPG",
+    "via": "he"
+  },
+  "rav-mordechai-eliyahu": {
+    "file": "rav-mordechai-eliyahu.jpg",
+    "license": "CC0",
+    "artist": "דוד בלחסן, מנהל אתר harav.org",
+    "credit": "דוד בלחסן, מנהל אתר harav.org",
+    "source": "https://commons.wikimedia.org/wiki/File:Mordechai_eliyahu.jpg",
+    "via": "he"
+  },
+  "herzl": {
+    "file": "herzl.jpg",
+    "license": "Public domain",
+    "artist": "Carl Pietzner",
+    "credit": "Image, Date.",
+    "source": "https://commons.wikimedia.org/wiki/File:Theodor_Herzl.jpg",
+    "via": "he"
+  },
+  "aharon-david-gordon": {
+    "file": "aharon-david-gordon.jpg",
+    "license": "Public domain",
+    "artist": "—",
+    "credit": "[1]",
+    "source": "https://commons.wikimedia.org/wiki/File:Gordon_A.D.jpg",
+    "via": "he"
+  },
+  "rashi": {
+    "file": "rashi.jpg",
+    "license": "Public domain",
+    "artist": "William of Paris",
+    "credit": "Elie Wiesel: Raschi - A Portrait",
+    "source": "https://commons.wikimedia.org/wiki/File:Rashi.JPG",
+    "via": "he"
+  },
+  "rambam": {
+    "file": "rambam.jpg",
+    "license": "Public domain",
+    "artist": "Blaisio Ugolino",
+    "credit": "https://collections.library.yale.edu/catalog/2008140",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif",
+    "via": "he"
+  },
+  "ramban": {
+    "file": "ramban.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Museu d'Història dels Jueus - Girona",
+    "credit": "https://www.girona.cat/call/cat/museu_col_cultura.php",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%97%D7%95%D7%AA%D7%9E%D7%AA_%D7%94%D7%A8%D7%9E%D7%91%22%D7%9F.jpg",
+    "via": "he"
+  },
+  "yehuda-halevi": {
+    "file": "yehuda-halevi.jpg",
+    "license": "Public domain",
+    "artist": "Raananms at Hebrew Wikipedia",
+    "credit": "Own work by the original uploader Original text: אני יצרתי",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%99%D7%94%D7%9C_%D7%A8%D7%90%D7%9C%D7%99.jpg",
+    "via": "he"
+  },
+  "yosef-karo": {
+    "file": "yosef-karo.jpg",
+    "license": "Public domain",
+    "artist": "Meir Kunstadt",
+    "credit": "https://lcdl.library.cofc.edu/lcdl/catalog/lcdl:65027",
+    "source": "https://commons.wikimedia.org/wiki/File:Postcard_portrait_of_Joseph_Karo_by_Meir_Kunstadt,_early_1900s.jpg",
+    "via": "he"
+  },
+  "ari": {
+    "file": "ari.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Louski1",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%A8%D7%91%D7%99%D7%A0%D7%95_%D7%99%D7%A6%D7%97%D7%A7_%D7%9C%D7%95%D7%A8%D7%99%D7%90_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99.JPG",
+    "via": "he"
+  },
+  "besht": {
+    "file": "besht.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Nahoumsabban",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Beshttomb1.jpg",
+    "via": "he"
+  },
+  "gra": {
+    "file": "gra.jpg",
+    "license": "Public domain",
+    "artist": "Winograd",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Vilna_Gaon,_Winograd_picture.jpg",
+    "via": "he"
+  },
+  "nachman": {
+    "file": "nachman.jpg",
+    "license": "Public domain",
+    "artist": "Lord Mountbatten",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabbi_Nahman_Tomb_(Uman,_Ukraine).JPG",
+    "via": "he"
+  },
+  "ben-ish-chai": {
+    "file": "ben-ish-chai.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "https://www.mytzadik.com/tzadik.aspx?id=53",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabbi_Yosef_Haim.jpg",
+    "via": "he"
+  },
+  "chafetz-chaim": {
+    "file": "chafetz-chaim.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "Giants of Jewry, by Aharon Surasky, published by Noble Offset Printer Inc. 1982, page 253.",
+    "source": "https://commons.wikimedia.org/wiki/File:Yisrael_Meir_Kagan.jpg",
+    "via": "he"
+  },
+  "rav-kook": {
+    "file": "rav-kook.jpg",
+    "license": "Public domain",
+    "artist": "צדוק בסן",
+    "credit": "This file is available from Jewish National Fund photo archive, under the digital ID no ID specifiedPress here to view all the images uploaded from the Jewish National Fund photo archiveThis tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D_-_%D7%94%D7%A8%D7%91_%D7%94%D7%9B%D7%94%D7%9F_%D7%A7%D7%95%D7%A7-JNF035679.jpeg",
+    "via": "he"
+  },
+  "chazon-ish": {
+    "file": "chazon-ish.jpg",
+    "license": "Public domain",
+    "artist": "The original uploader was Nesher at English Wikipedia.",
+    "credit": "Transferred from en.wikipedia to Commons by DarwIn using CommonsHelper.",
+    "source": "https://commons.wikimedia.org/wiki/File:Chazon_Ish.jpg",
+    "via": "he"
+  },
+  "rav-uziel": {
+    "file": "rav-uziel.jpg",
+    "license": "Public domain",
+    "artist": "לא ידוע (Transfered by מתניה/Original uploaded by עפולה)",
+    "credit": "תמונה זו נסרקה מחוברת \"הגלגל\" שיצאה לאור עד 1948.",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabbi_Ben-Zion_Meir_Hai_Uziel.jpg",
+    "via": "he"
+  },
+  "rav-tzvi-yehuda": {
+    "file": "rav-tzvi-yehuda.jpg",
+    "license": "CC BY 4.0",
+    "artist": "ארכיון דן הדני, האוסף הלאומי לתצלומים על שם משפחת פריצקר, הספרייה הלאומית Dan Hadani Collection, The Pritzker Family National Photography Collection, The National Library of Israel",
+    "credit": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL990039850030205171/NLI",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A8%D7%91_%D7%A6%D7%91%D7%99_%D7%99%D7%94%D7%95%D7%93%D7%94_%D7%A7%D7%95%D7%A7_%D7%A2%D7%9D_%D7%90%D7%A8%D7%99%D7%90%D7%9C_%D7%A9%D7%A8%D7%95%D7%9F_%D7%95%D7%92%D7%90%D7%95%D7%9C%D7%94_%D7%9B%D7%94%D7%9F_%D7%91%D7%A2%D7%9C%D7%99%D7%99%D7%94_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94_%D7%A9%D7%9C_%D7%90%D7%9C%D7%95%D7%9F_%D7%9E%D7%95%D7%A8%D7%94_(cropped).jpg",
+    "via": "he"
+  },
+  "rav-moshe-feinstein": {
+    "file": "rav-moshe-feinstein.jpg",
+    "license": "Public domain",
+    "artist": "ChanochGruenman at English Wikipedia",
+    "credit": "Own work by the original uploader",
+    "source": "https://commons.wikimedia.org/wiki/File:Reb_Moshe_Feinstein.jpg",
+    "via": "he"
+  },
+  "rav-shach": {
+    "file": "rav-shach.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Beni Birk",
+    "credit": "This image is available from National Library of Israel under the digital ID: 990040332590205171 (004033259)",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabbi_shah.jpg",
+    "via": "he"
+  },
+  "lubavitcher-rebbe": {
+    "file": "lubavitcher-rebbe.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "יחי המלך המשיח770",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Menachem_Mendel_Schneerson.jpg",
+    "via": "he"
+  },
+  "rav-elyashiv": {
+    "file": "rav-elyashiv.jpg",
+    "license": "Public domain",
+    "artist": "Ori~",
+    "credit": "Own work after File:RavElyashiv2.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:RavElyashiv21.JPG",
+    "via": "he"
+  },
+  "rav-ovadia": {
+    "file": "rav-ovadia.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Alloni",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Harav_Ovadia_Yosef.JPG",
+    "via": "he"
+  },
+  "ahad-haam": {
+    "file": "ahad-haam.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "National Library of Israel, Schwadron Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahad_Haam.jpg",
+    "via": "he"
+  },
+  "ben-yehuda": {
+    "file": "ben-yehuda.jpg",
+    "license": "Public domain",
+    "artist": "Ya'ackov Ben-Dov",
+    "credit": "id.lib.harvard.edu",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Eliezer_Ben-Yehuda_(cropped).jpg",
+    "via": "he"
+  },
+  "henrietta-szold": {
+    "file": "henrietta-szold.jpg",
+    "license": "CC BY 3.0",
+    "artist": "Alexander Ganan",
+    "credit": "National Library of Israel, Schwadron collection",
+    "source": "https://commons.wikimedia.org/wiki/File:Henrietta_Szold.jpg",
+    "via": "he"
+  },
+  "trumpeldor": {
+    "file": "trumpeldor.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL990027784180205171/NLI#$FL12171748",
+    "source": "https://commons.wikimedia.org/wiki/File:Joseph_Trumpeldor.jpg",
+    "via": "he"
+  },
+  "jabotinsky": {
+    "file": "jabotinsky.jpg",
+    "license": "Public domain",
+    "artist": "צלמי קק\"ל",
+    "credit": "This file is available from Jewish National Fund photo archive, under the digital ID no ID specifiedPress here to view all the images uploaded from the Jewish National Fund photo archiveThis tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%96%D7%90%D7%91_%D7%96%27%D7%91%D7%95%D7%98%D7%99%D7%A0%D7%A1%D7%A7%D7%99-JNF010760.jpeg",
+    "via": "he"
+  },
+  "berl-katznelson": {
+    "file": "berl-katznelson.jpg",
+    "license": "Public domain",
+    "artist": "Kluger Zoltan",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D836-117.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Berl_Katznelson_1934.jpg",
+    "via": "he"
+  },
+  "ben-gurion": {
+    "file": "ben-gurion.jpg",
+    "license": "Public domain",
+    "artist": "Fritz Cohen",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D597-087.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_(D597-087).jpg",
+    "via": "he"
+  },
+  "sharett": {
+    "file": "sharett.jpg",
+    "license": "Public domain",
+    "artist": "Hugo Mendelson",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D685-038.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Moshe_Sharet.jpg",
+    "via": "he"
+  },
+  "eshkol": {
+    "file": "eshkol.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "David Eldan",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D699-070.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_prime_minister_Levy_Eshkol._August_1963._D699-070.jpg",
+    "via": "he"
+  },
+  "golda": {
+    "file": "golda.jpg",
+    "license": "Public domain",
+    "artist": "Marion S. Trikosko",
+    "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsc.03265.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Golda_Meir_03265u.jpg",
+    "via": "he"
+  },
+  "begin": {
+    "file": "begin.jpg",
+    "license": "Public domain",
+    "artist": "USAF personnel",
+    "credit": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Menachem_Begin_1978_(cropped).jpg",
+    "via": "he"
+  },
+  "shamir": {
+    "file": "shamir.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Yolene Haik (יולנה חייק)",
+    "credit": "This image is available from National Library of Israel under the digital ID: 990040323390205171 (004032339)",
+    "source": "https://commons.wikimedia.org/wiki/File:Yitzhak_Shamir_1992_Dan_Hadani_Archive_(1).jpg",
+    "via": "he"
+  },
+  "rabin": {
+    "file": "rabin.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Knesset photographer",
+    "credit": "This file was donated to Wikimedia Commons by the Knesset Archives. link to the source:Yizhak RabinTo view all images uploaded courtesy of Knesset Archive This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Yizhak_Rabin_(00310004).jpg",
+    "via": "he"
+  },
+  "peres": {
+    "file": "peres.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon",
+    "credit": "https://embassies.gov.il/new-york/General/shimon-peres.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shimon_Peres_-_portrait_photograh_-_1996_(full).jpg",
+    "via": "he"
+  },
+  "sharon": {
+    "file": "sharon.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon",
+    "credit": "Government Press Office of Israel",
+    "source": "https://commons.wikimedia.org/wiki/File:Ariel_Sharon_official_portrait_2001.webp",
+    "via": "he"
+  },
+  "barak": {
+    "file": "barak.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Adi Cohen Zedek (עדי כהן צדק)",
+    "credit": "המכון למדיניות ואסטרטגיה במרכז הבינתחומי הרצליה",
+    "source": "https://commons.wikimedia.org/wiki/File:Ehud_Barak_2016_-_Herzliya_Conference_2016_3015_(cropped).jpg",
+    "via": "he"
+  },
+  "olmert": {
+    "file": "olmert.jpg",
+    "license": "Public domain",
+    "artist": "State Department photo by Michael Gross",
+    "credit": "U.S. Department of State, [1]",
+    "source": "https://commons.wikimedia.org/wiki/File:Clinton_and_Olmert_2009_(cropped).png",
+    "via": "he"
+  },
+  "netanyahu": {
+    "file": "netanyahu.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon",
+    "credit": "Government Press Office of Israel",
+    "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu,_February_2023.jpg",
+    "via": "he"
+  },
+  "bennett": {
+    "file": "bennett.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D1233-048.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Naftali_Bennett_official_portrait.jpg",
+    "via": "he"
+  },
+  "weizmann": {
+    "file": "weizmann.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Hugo Mendelson",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D670-029.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_President_Chaim_Weizmann_(retouched).jpg",
+    "via": "he"
+  },
+  "ben-zvi": {
+    "file": "ben-zvi.jpg",
+    "license": "Public domain",
+    "artist": "Fritz Cohen",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D673-098.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Yitzhak_Ben-Zvi.jpg",
+    "via": "he"
+  },
+  "shazar": {
+    "file": "shazar.jpg",
+    "license": "Public domain",
+    "artist": "Fritz Cohen",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D638-061.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Zalman_Shazar.jpg",
+    "via": "he"
+  },
+  "katzir": {
+    "file": "katzir.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Gotfried Danny, Dan Hadani Collection, The Pritzker Family National Photography Collection, The National Library of Israel",
+    "credit": "https://www.nli.org.il/en/images/NNL_ARCHIVE_AL990040147620205171/NLI#$FL45806166",
+    "source": "https://commons.wikimedia.org/wiki/File:Ephraim_Katzir_visited_the_Tel_Aviv_Wax_Museum_(cropped).jpg",
+    "via": "en"
+  },
+  "navon": {
+    "file": "navon.jpg",
+    "license": "CC BY 3.0",
+    "artist": "No machine-readable author provided. Wierzba assumed (based on copyright claims).",
+    "credit": "No machine-readable source provided. Own work assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Yitzhak_Navon_1.jpg",
+    "via": "he"
+  },
+  "herzog-chaim": {
+    "file": "herzog-chaim.jpg",
+    "license": "CC BY 2.5",
+    "artist": "מרצ'ל מיכאל אלמגור",
+    "credit": "Mihael Almagor - Photo Universal via the PikiWiki - Israel free image collection project",
+    "source": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_41500_Haim_Hertzog_(cropped1).jpg",
+    "via": "he"
+  },
+  "ezer-weizman": {
+    "file": "ezer-weizman.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "IAF Magazine photographer",
+    "credit": "This file contains IDF content and released by the Israeli Defence Forces Spokesperson's Unit.To view all images uploaded courtesy of IDF Spokesperson's Unit This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Ezer_Weizman_9.jpg",
+    "via": "he"
+  },
+  "rivlin": {
+    "file": "rivlin.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon, Government Press Office (Israel)",
+    "credit": "Spokesperson unit of the President of Israel - דוברות בית הנשיא",
+    "source": "https://commons.wikimedia.org/wiki/File:Reuven_Rivlin_as_the_president_of_Israel.jpg",
+    "via": "he"
+  },
+  "herzog-isaac": {
+    "file": "herzog-isaac.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Avi Ohayon",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D1233-049.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Isaac_Herzog,_July_2021_(D1233-049).JPG",
+    "via": "he"
+  },
+  "yitzhak-sadeh": {
+    "file": "yitzhak-sadeh.jpg",
+    "license": "Public domain",
+    "artist": "Israeli GPO photographer",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D638-080.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Yitzhak_Sadeh_1950.jpg",
+    "via": "he"
+  },
+  "wingate": {
+    "file": "wingate.jpg",
+    "license": "Public domain",
+    "artist": "U.S. military photo",
+    "credit": "http://www.army.mil/cmh-pg/books/wwii/70-42/70-42c.htm Originally from en.wikipedia; description page is/was here.",
+    "source": "https://commons.wikimedia.org/wiki/File:Ordecharleswingate.jpg",
+    "via": "he"
+  },
+  "dayan": {
+    "file": "dayan.jpg",
+    "license": "Public domain",
+    "artist": "Karl H. Schumacher; White House photo",
+    "credit": "This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Mosche_Dajan.jpg",
+    "via": "he"
+  },
+  "yigal-alon": {
+    "file": "yigal-alon.jpg",
+    "license": "Public domain",
+    "artist": "—",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D707-056.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yigal_Allon_(cropped).jpg",
+    "via": "he"
+  },
+  "bar-lev": {
+    "file": "bar-lev.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Danny Gotfried",
+    "credit": "This file is available from Dan Hadani collection of the National Library of Israel. link to the source:Labour Party discussing the Peace Agreement with Egypt.",
+    "source": "https://commons.wikimedia.org/wiki/File:Bar-Lev(cropped).jpg",
+    "via": "he"
+  },
+  "dado": {
+    "file": "dado.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "IDF Spokesperson's Unit photographer",
+    "credit": "This file contains IDF content and released by the Israeli Defence Forces Spokesperson's Unit.To view all images uploaded courtesy of IDF Spokesperson's Unit This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Elazar_(Dado).jpg",
+    "via": "he"
+  },
+  "motta-gur": {
+    "file": "motta-gur.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "IDF Spokesperson's Unit photographer",
+    "credit": "This file contains IDF content and released by the Israeli Defence Forces Spokesperson's Unit.To view all images uploaded courtesy of IDF Spokesperson's Unit This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Mordechai_Gur,_Chief_of_General_Staff.jpg",
+    "via": "he"
+  },
+  "raful": {
+    "file": "raful.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Knesset photographer",
+    "credit": "This file was donated to Wikimedia Commons by the Knesset Archives. link to the source:Rafael EitanTo view all images uploaded courtesy of Knesset Archive This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Rafael_Eitan_(00330604).jpg",
+    "via": "he"
+  },
+  "meir-har-zion": {
+    "file": "meir-har-zion.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "http://www.202.org.il/Pages/yechida101/har.php",
+    "source": "https://commons.wikimedia.org/wiki/File:Meir_Har-Zion.jpg",
+    "via": "he"
+  },
+  "yoni-netanyahu": {
+    "file": "yoni-netanyahu.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Itay Zalait - איתי זלאיט",
+    "credit": "They were sent to me by Itay Zalait",
+    "source": "https://commons.wikimedia.org/wiki/File:The_statue_of_Jonathan_Netanyahu_at_Entebbe_International_Airport_in_Uganda;_sculptor_Itay_Zalait_(6).jpg",
+    "via": "en"
+  },
+  "bialik": {
+    "file": "bialik.jpg",
+    "license": "Public domain",
+    "artist": "Avraham Soskin",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D602-042.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:Hayyim_Nahman_Bialik_1923.jpg",
+    "via": "he"
+  },
+  "tchernichovsky": {
+    "file": "tchernichovsky.jpg",
+    "license": "Public domain",
+    "artist": "Š. Bajeris (Laisvės Al. 58, Kaunas)",
+    "credit": "National Photo Collection D658-002",
+    "source": "https://commons.wikimedia.org/wiki/File:Shaul_Tchernichovsky_1927.jpg",
+    "via": "he"
+  },
+  "agnon": {
+    "file": "agnon.jpg",
+    "license": "Public domain",
+    "artist": "Israeli GPO photographer",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D507-065.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%A4%D7%95%D7%A8%D7%98%D7%A8%D7%98_%D7%A9%22%D7%99_%D7%A2%D7%92%D7%A0%D7%95%D7%9F_(cropped).jpg",
+    "via": "he"
+  },
+  "rachel": {
+    "file": "rachel.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Rachel_Bluwstein_P1180705.JPG",
+    "via": "he"
+  },
+  "alterman": {
+    "file": "alterman.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author",
+    "credit": "http://gpophotoheb.gov.il/fotoweb/Grid.fwx?search=D507-063.jpg#Preview1 Kfar Saba Municipal Museum",
+    "source": "https://commons.wikimedia.org/wiki/File:Natan_Alterman.jpg",
+    "via": "en"
+  },
+  "leah-goldberg": {
+    "file": "leah-goldberg.jpg",
+    "license": "Public domain",
+    "artist": "David Eldan",
+    "credit": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office (link), under the digital ID D507-061.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information.",
+    "source": "https://commons.wikimedia.org/wiki/File:A_portrait_of_national_poetess_Lea_Goldberg._D507-061.jpg",
+    "via": "he"
+  },
+  "shoshana-damari": {
+    "file": "shoshana-damari.jpg",
+    "license": "Public domain",
+    "artist": "News photo",
+    "credit": "ebay",
+    "source": "https://commons.wikimedia.org/wiki/File:Shoshana_Damari_-_1973.jpg",
+    "via": "he"
+  },
+  "amichai": {
+    "file": "amichai.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Yehiam Gal",
+    "credit": "This image is available from National Library of Israel under the digital ID: 990040263920205171 (920205171)",
+    "source": "https://commons.wikimedia.org/wiki/File:Yehuda_Amichai_1987.jpg",
+    "via": "he"
+  },
+  "naomi-shemer": {
+    "file": "naomi-shemer.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Boris Carmi",
+    "credit": "This image is available from National Library of Israel under the digital ID: 997009452362705171",
+    "source": "https://commons.wikimedia.org/wiki/File:Naomi_Shemer_(997009452362705171).jpg",
+    "via": "he"
+  },
+  "ab-yehoshua": {
+    "file": "ab-yehoshua.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Arielinson",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:A_B_Yehoshua_DSC0153.jpg",
+    "via": "he"
+  },
+  "amos-oz": {
+    "file": "amos-oz.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Hadadbox",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:Amos_Oz_writer.jpg",
+    "via": "he"
+  },
+  "arik-einstein": {
+    "file": "arik-einstein.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Yosi Rot",
+    "credit": "This file is available from Dan Hadani collection of the National Library of Israel. link to the source:Israeli singer Arik Einstein.",
+    "source": "https://commons.wikimedia.org/wiki/File:Israeli_singer_Arik_Einstein_(FL45769289).jpg",
+    "via": "he"
+  },
+  "ehud-manor": {
+    "file": "ehud-manor.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Shalom Bar Tal",
+    "credit": "This file is available from Dan Hadani collection of the National Library of Israel. link to the source:Entertainer Ehud Manor in his night radio show.",
+    "source": "https://commons.wikimedia.org/wiki/File:Entertainer_Ehud_Manor_in_his_night_radio_show_(FL45730808).jpg",
+    "via": "he"
+  },
+  "meir-ariel": {
+    "file": "meir-ariel.jpg",
+    "license": "Attribution",
+    "artist": "The original uploader was סקרלט at Hebrew Wikipedia.",
+    "credit": "Transferred from he.wikipedia to Commons. W:HE:ויקיפדיה:אישורים להעתקה/מאיר אריאל",
+    "source": "https://commons.wikimedia.org/wiki/File:Meir_Ariel.jpg",
+    "via": "he"
+  },
+  "einstein": {
+    "file": "einstein.jpg",
+    "license": "Public domain",
+    "artist": "Oren Jack Turner",
+    "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3b46036.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg",
+    "via": "he"
+  },
+  "ada-yonath": {
+    "file": "ada-yonath.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Hareesh N. Nampoothiri",
+    "credit": "Own WorkHome Page: Haree Fotografie",
+    "source": "https://commons.wikimedia.org/wiki/File:Ada_E._Yonath.jpg",
+    "via": "he"
+  },
+  "dan-shechtman": {
+    "file": "dan-shechtman.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Technion - Israel Institute of Technology",
+    "credit": "File:Shechtman_(2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dan_Shechtman.jpg",
+    "via": "he"
+  },
+  "robert-aumann": {
+    "file": "robert-aumann.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Eladkarmel",
+    "credit": "Own work",
+    "source": "https://commons.wikimedia.org/wiki/File:%D7%A4%D7%A8%D7%95%D7%A4%D7%A1%D7%95%D7%A8_%D7%90%D7%95%D7%9E%D7%9F_1.jpg",
+    "via": "he"
+  }
+}
