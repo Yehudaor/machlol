@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "images": "node scripts/fetch-images.mjs",
     "images:optimize": "node scripts/optimize-images.mjs",
+    "validate": "node scripts/validate.mjs",
     "icons": "node scripts/gen-icons.mjs"
   },
   "dependencies": {

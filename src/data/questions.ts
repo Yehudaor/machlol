@@ -4,8 +4,10 @@
 // questions-extra מייבא מכאן רק את הטיפוס Question, שנמחק בקומפילציה,
 // ולכן אין כאן תלות מעגלית אמיתית בזמן ריצה.
 import { QUESTIONS_EXTRA } from './questions-extra'
+import { QUESTIONS_TANACH } from './questions-tanach'
+import { QUESTIONS_HISTORY } from './questions-history'
 
-export type TopicId = 'torah' | 'state' | 'wars' | 'culture' | 'science' | 'people'
+export type TopicId = 'torah' | 'tanach' | 'state' | 'wars' | 'culture' | 'science' | 'people'
 
 export interface Question {
   id: string
@@ -19,6 +21,7 @@ export interface Question {
 
 export const TOPICS: { id: TopicId; label: string; hint: string; icon: string }[] = [
   { id: 'torah', label: 'תורה ויהדות', hint: 'חכמים, ספרים, מועדים', icon: '📜' },
+  { id: 'tanach', label: 'תנ"ך', hint: 'מלכים, נביאים, גלויות', icon: '📖' },
   { id: 'state', label: 'ארץ ומדינה', hint: 'ציונות, מדינה, פוליטיקה', icon: '🇮🇱' },
   { id: 'wars', label: 'צבא ומלחמות', hint: 'מערכות, מבצעים, מפקדים', icon: '🎖️' },
   { id: 'people', label: 'זהה את האיש', hint: 'תמונות של דמויות מפתח', icon: '👤' },
@@ -1036,7 +1039,12 @@ export const QUESTIONS: Question[] = [
   },
 ]
 
-export const ALL_QUESTIONS: Question[] = [...QUESTIONS, ...QUESTIONS_EXTRA]
+export const ALL_QUESTIONS: Question[] = [
+  ...QUESTIONS,
+  ...QUESTIONS_EXTRA,
+  ...QUESTIONS_TANACH,
+  ...QUESTIONS_HISTORY,
+]
 
 export const QUESTIONS_BY_TOPIC = ALL_QUESTIONS.reduce<Record<string, Question[]>>((acc, q) => {
   ;(acc[q.topic] ??= []).push(q)
